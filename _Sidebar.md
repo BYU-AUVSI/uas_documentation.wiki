@@ -2,9 +2,9 @@
 
 # Contents
 1. Introduction
-1. [[System Overview]]
     - ROS
     - GitHub
+1. [[System Overview]]
 1. Flight Platform
     - Control Surfaces and Trim
     - Radio Control (Manual)
