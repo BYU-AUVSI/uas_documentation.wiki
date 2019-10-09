@@ -14,5 +14,5 @@
     - Path Planning
 1. Unmanned Ground Vehicle
 1. [[Appendix A: Quick Start Guide]]
-1. Appendix B: Checklists
+1. [[Appendix B: Checklists]]
 1. Appendix C: Tutorials
