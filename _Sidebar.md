@@ -1,4 +1,4 @@
-1. [[Home]]
+[[Home]]
 1. Introduction
 1. System Overview
     - ROS
