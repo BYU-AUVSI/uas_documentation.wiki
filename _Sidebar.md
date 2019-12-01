@@ -2,7 +2,7 @@
 [[Flight Log]]
 # Contents
 1. Introduction
-    - ROS
+    - [[ROS]]
     - GitHub
 1. [[System Overview]]
 1. Flight Platform
